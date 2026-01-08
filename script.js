@@ -7,7 +7,7 @@ const resultTitle = document.getElementById("result-title");
 const resultSubtitle = document.getElementById("result-subtitle");
 
 const MODEL_URL =
-  "https://detect.roboflow.com/liya-y6tnm/11?api_key=YOUR_API_KEY"; // 🔴 replace API key
+  "https://detect.roboflow.com/liya-y6tnm/11?api_key=6JUDsfKEWcpncQBxqbfY"; // 🔴 replace API key
 
 // 🎥 Start camera
 navigator.mediaDevices.getUserMedia({
@@ -72,3 +72,4 @@ shutter.addEventListener("click", () => {
   const snap = canvas.toDataURL("image/png");
   console.log("Captured image:", snap);
 });
+
